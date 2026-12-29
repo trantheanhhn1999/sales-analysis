@@ -1,1 +1,2 @@
 notes: check outliers
+note: fix date parsing
